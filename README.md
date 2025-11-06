@@ -1,0 +1,2 @@
+# CS2201_DBMS
+SQL LAB 
